@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nine9 corner — Kedai Kopi Modern &amp; Manual Brew</title>
+  <meta name="description"
+    content="nine9 corner — kedai kopi modern dengan biji single origin pilihan, manual brew, dan ruang kerja yang nyaman. Buka Senin–Jumat 08.00–10.00, Sabtu–Minggu 09.00–00.00." />
+  <meta name="theme-color" content="#12100E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%95%3C/text%3E%3C/svg%3E" />
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="brand" aria-label="nine9 corner — beranda">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M6 11h16v8a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6v-8Z" stroke="currentColor" stroke-width="2.2"
+              stroke-linejoin="round" />
+            <path d="M22 13h2.5a3.5 3.5 0 0 1 0 7H22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M11 4c0 1.6-1.6 2-1.6 3.6M16 4c0 1.6-1.6 2-1.6 3.6" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__text">nine9<em>corner</em></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#menu">Menu</a>
+        <a href="#cerita">Cerita</a>
+        <a href="#proses">Proses</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kunjungi">Kunjungi</a>
+        <a href="#menu" class="nav__cta">Pesan Sekarang</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="cart-btn" id="cartOpen" aria-label="Buka keranjang">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 5h2l2.2 10.2a2 2 0 0 0 2 1.6h7.4a2 2 0 0 0 2-1.6L21 8H7" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="10" cy="20" r="1.4" fill="currentColor" />
+            <circle cx="18" cy="20" r="1.4" fill="currentColor" />
+          </svg>
+          <span class="cart-btn__badge" id="cartCount">0</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="pill reveal"><span class="dot"></span> Sen–Jum 08.00–10.00 · Sab–Min 09.00–00.00</span>
+          <h1 class="reveal">Lebih dari 
+            sekedar <span class="ital">kopi</span><br />sudut nyaman<br />untuk
+            <span class="stroke">ceritamu</span>.</h1>
+          <p class="hero__lead reveal">
+            Selamat datang di nine9 corner. Tempat di mana aroma kopi segar, obrolan hangat, dan ide-ide cemerlang bertemu. Temukan minuman favoritmu dan nikmati momennya hari ini.
+          </p>
+          <div class="hero__cta reveal">
+            <a href="#menu" class="btn btn--primary">
+              Lihat Menu
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#cerita" class="btn btn--ghost">Kenali Kami</a>
+          </div>
+
+          <dl class="hero__stats reveal">
+            <div>
+              <dt>2</dt>
+              <dd>Single origin</dd>
+            </div>
+            <div>
+              <dt>4.8<small>/5</small></dt>
+              <dd>1.284 ulasan</dd>
+            </div>
+            <div>
+              <dt>7 th</dt>
+              <dd>Meracik kopi</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="cup-wrap">
+            <img src="foto/redvelvet.jpg"
+              alt="Secangkir Red Velvet di meja kayu" loading="eager" width="900" height="1200" />
+            <div class="steam" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+          <div class="float-card float-card--top">
+            <span class="float-card__icon">☕</span>
+            <div><strong>Red Velvet
+            </strong><small>Non-Coffee · Cokelat · Smooth</small></div>
+          </div>
+          <div class="float-card float-card--bottom">
+            <div class="avatars"><i></i><i></i><i></i><i></i></div>
+            <div><strong>2.5k+ pelanggan</strong><small>setia tiap pekan</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>SANGRAI MANDIRI</span><b>✦</b><span>SINGLE ORIGIN</span><b>✦</b><span>MANUAL
+            BREW</span><b>✦</b><span>DESSERT PAIRING</span><b>✦</b><span>WI-FI CEPAT</span><b>✦</b>
+          <span>SANGRAI MANDIRI</span><b>✦</b><span>SINGLE ORIGIN</span><b>✦</b><span>MANUAL
+            BREW</span><b>✦</b><span>DESSERT PAIRING</span><b>✦</b><span>WI-FI CEPAT</span><b>✦</b>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU ================= -->
+    <section class="section" id="menu">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow reveal">Menu Pilihan</span>
+            <h2 class="reveal">Diseduh sesuai<br /><span class="ital">suasana hati</span> kamu.</h2>
+          </div>
+          <p class="section__desc reveal">
+            Semua harga sudah termasuk pajak. Bisa request level gula, suhu, dan es —
+            tulis di catatan saat checkout.
+          </p>
+        </div>
+
+        <div class="tabs reveal" id="menuTabs" role="tablist" aria-label="Kategori menu">
+          <button class="tab is-active" role="tab" aria-selected="true" data-cat="all">Semua</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="signature">Signature</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="espresso">Espresso Bar</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="brew">Manual Brew</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="nonkopi">Non-Kopi</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="makanan">Makanan</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================= CERITA ================= -->
+    <section class="section section--alt" id="cerita">
+      <div class="wrap split">
+        <div class="split__media reveal">
+          <img src="foto/interior-kedai.jpg"
+            alt="Interior kedai kopi dengan pencahayaan hangat" loading="lazy" width="1000" height="1200" />
+          <div class="badge-float">
+            <strong>Sejak 2019</strong>
+            <small>Dimulai dari 1 mesin espresso &amp; 6 kursi.</small>
+          </div>
+        </div>
+        <div class="split__copy">
+          <span class="eyebrow reveal">Cerita Kami</span>
+          <h2 class="reveal">Kopi yang jujur,<br />dari petani yang <span class="ital">dikenal.</span></h2>
+          <p class="reveal">
+            Kami membeli green bean langsung dari koperasi petani di Gayo, Toraja, dan Kintamani —
+            tanpa perantara panjang. Setiap batch disangrai di belakang bar, dan kamu bisa
+            melihat tanggal sangrai di kemasan yang kami jual.
+          </p>
+          <p class="reveal">
+            Ruangannya dirancang untuk dua hal: ngobrol lama, atau kerja sampai larut. Colokan
+            di tiap meja, Wi-Fi 100 Mbps, dan musik yang tidak berteriak.
+          </p>
+          <ul class="feature-list reveal">
+            <li><span>01</span> Biji disangrai maksimal 7 hari sebelum diseduh</li>
+            <li><span>02</span> Barista bersertifikat SCA, bukan sekadar barista</li>
+            <li><span>03</span> Kopi susu pakai susu segar lokal, tanpa kental manis</li>
+            <li><span>04</span> Cup &amp; sedotan ramah lingkungan, tanpa biaya tambahan</li>
+          </ul>
+          <a href="#kunjungi" class="btn btn--primary reveal">Rencanakan Kunjungan</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROSES ================= -->
+    <section class="section" id="proses">
+      <div class="wrap">
+        <div class="section__head section__head--center">
+          <div>
+            <span class="eyebrow reveal">Proses</span>
+            <h2 class="reveal">Empat langkah, <span class="ital">nol kompromi.</span></h2>
+          </div>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Pemilihan Biji</h3>
+            <p>Cupping mingguan untuk memilih lot dengan skor 84+ dan profil bersih.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Sangrai Presisi</h3>
+            <p>Profil sangrai dicatat per batch: suhu, durasi, dan development time.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Ekstraksi</h3>
+            <p>Rasio dan grind disesuaikan harian mengikuti kelembapan ruangan.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Penyajian</h3>
+            <p>Disajikan di atas keramik lokal, dengan kartu profil rasa tiap batch.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERI ================= -->
+    <section class="section section--alt" id="galeri">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow reveal">Galeri</span>
+            <h2 class="reveal">Suasana yang <span class="ital">bisa kamu rasakan</span><br />sebelum datang.</h2>
+          </div>
+          <p class="section__desc reveal">Diambil sore hari, saat cahaya paling jujur.</p>
+        </div>
+        <div class="gallery">
+          <figure class="g reveal"><img
+              src="foto/galeri-bar-utama.jpg"
+              alt="Bar kopi dengan mesin espresso" loading="lazy" />
+            <figcaption>Bar utama</figcaption>
+          </figure>
+          <figure class="g g--tall reveal"><img
+              src="foto/galeri-latte-art.jpg"
+              alt="Latte art di atas meja" loading="lazy" />
+            <figcaption>Latte art</figcaption>
+          </figure>
+          <figure class="g reveal"><img
+              src="foto/galeri-biji-sangrai.jpg"
+              alt="Biji kopi sangrai" loading="lazy" />
+            <figcaption>Biji sangrai</figcaption>
+          </figure>
+          <figure class="g g--wide reveal"><img
+              src="foto/galeri-area-duduk.jpg"
+              alt="Area duduk kedai kopi" loading="lazy" />
+            <figcaption>Area duduk</figcaption>
+          </figure>
+          <figure class="g reveal"><img
+              src="foto/galeri-pour-over.jpg"
+              alt="Proses manual brew pour over" loading="lazy" />
+            <figcaption>Pour over</figcaption>
+          </figure>
+          <figure class="g reveal"><img
+              src="foto/galeri-pairing.jpg"
+              alt="Cangkir kopi dan croissant" loading="lazy" />
+            <figcaption>Pairing</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONI ================= -->
+    <section class="section" id="ulasan">
+      <div class="wrap">
+        <div class="section__head section__head--center">
+          <div>
+            <span class="eyebrow reveal">Kata Mereka</span>
+            <h2 class="reveal">4.9 dari <span class="ital">1.284 ulasan.</span></h2>
+          </div>
+        </div>
+
+        <div class="quotes reveal" id="quotes">
+          <div class="quote is-active">
+            <p>“Cold brew-nya beda kelas. Nggak asam, nggak pahit berlebihan, dan tetap enak walau udah lewat 2 jam di
+              meja. Tempat kerja terbaik di kota ini.”</p>
+            <div class="quote__by"><span class="quote__av">R</span>
+              <div><strong>Rangga P.</strong><small>Designer · pelanggan 2 tahun</small></div>
+            </div>
+          </div>
+          <div class="quote">
+            <p>“Saya beli biji Gayo di sini tiap dua minggu. Tanggal sangrai selalu jelas, dan baristanya mau
+              menjelaskan profil rasanya tanpa bikin saya merasa bodoh.”</p>
+            <div class="quote__by"><span class="quote__av">A</span>
+              <div><strong>Ayu L.</strong><small>Home brewer</small></div>
+            </div>
+          </div>
+          <div class="quote">
+            <p>“Datang jam 9 malam, duduk sampai tutup. Kopi susu gula aren + pisang goreng = penutup hari kerja yang
+              benar.”</p>
+            <div class="quote__by"><span class="quote__av">D</span>
+              <div><strong>Dimas S.</strong><small>Engineering lead</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="quote-dots" id="quoteDots"></div>
+      </div>
+    </section>
+
+    <!-- ================= KUNJUNGI ================= -->
+    <section class="section section--alt" id="kunjungi">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow reveal">Kunjungi</span>
+            <h2 class="reveal">Kami di <span class="ital">Jl. Tuanku Tambusai</span>,<br />bukan di internet.</h2>
+          </div>
+          <p class="section__desc reveal">Parkir motor gratis, parkir mobil tersedia di halaman depan.</p>
+        </div>
+
+        <div class="visit">
+          <div class="visit__info reveal">
+            <div class="info-card">
+              <h3>Alamat</h3>
+              <p>Jl. Tuanku Tambusai, Bangkinang<br />Kec. Bangkinang, Kabupaten Kampar<br />Riau 28463</p>
+            </div>
+            <div class="info-card">
+              <h3>Jam Buka</h3>
+              <ul class="hours">
+                <li><span>Senin – Jumat</span><span>08.00 – 10.00</span></li>
+                <li><span>Sabtu – Minggu</span><span>09.00 – 00.00</span></li>
+                <li class="hours__now" id="openNow"><span>Status</span><span>Memuat…</span></li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <h3>Kontak</h3>
+              <p><a href="tel:+6276212345">+62 762 1234 567</a><br /><a
+                  href="mailto:halo@nine9corner.id">halo@nine9corner.id</a></p>
+            </div>
+          </div>
+          <div class="visit__map reveal">
+            <iframe title="Lokasi nine9 corner — Jl. Tuanku Tambusai, Bangkinang"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=101.0035%2C0.3220%2C101.0415%2C0.3530&layer=mapnik&marker=0.3378%2C101.0225"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta">
+      <div class="wrap cta__inner reveal">
+        <div>
+          <h2>Ngopi dulu, <span class="ital">kerja nanti.</span></h2>
+          <p>Pesan lewat website, ambil di bar, atau minta diantar dalam 10 km.</p>
+        </div>
+        <form class="newsletter" id="newsletter" novalidate>
+          <label class="sr-only" for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="emailkamu@gmail.com" required />
+          <button class="btn btn--primary" type="submit">Kirim Promo</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M6 11h16v8a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6v-8Z" stroke="currentColor" stroke-width="2.2"
+                stroke-linejoin="round" />
+              <path d="M22 13h2.5a3.5 3.5 0 0 1 0 7H22" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand__text">nine9<em>corner</em></span>
+        </a>
+        <p>Kedai kopi modern di Bangkinang, Kampar. Disangrai sendiri, diseduh dengan alasan.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="TikTok">TT</a>
+          <a href="#" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <div>
+        <h4>Jelajahi</h4>
+        <a href="#menu">Menu</a><a href="#cerita">Cerita</a><a href="#galeri">Galeri</a><a href="#kunjungi">Kunjungi</a>
+      </div>
+      <div>
+        <h4>Layanan</h4>
+        <a href="#">Reservasi Meja</a><a href="#">Catering &amp; Event</a><a href="#">Biji Langganan</a><a
+          href="#">Kerja Sama</a>
+      </div>
+      <div>
+        <h4>Jam Operasional</h4>
+        <p class="muted">Sen – Jum: 08.00 – 10.00<br />Sab – Min: 09.00 – 00.00</p>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <span>© <span id="year">2026</span> nine9 corner. Dibuat dengan kopi, bukan deadline.</span>
+      <span>Bangkinang, Kampar, Riau</span>
+    </div>
+  </footer>
+
+  <!-- ================= CART DRAWER ================= -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart" id="cart" aria-label="Keranjang pesanan" aria-hidden="true">
+    <div class="cart__head">
+      <h3>Pesanan Kamu</h3>
+      <button class="cart__close" id="cartClose" aria-label="Tutup keranjang">✕</button>
+    </div>
+    <div class="cart__body" id="cartBody">
+      <p class="cart__empty">Keranjang masih kosong.<br /><small>Pilih menu favoritmu dulu ya.</small></p>
+    </div>
+    <div class="cart__foot">
+      <div class="cart__row"><span>Subtotal</span><strong id="cartSubtotal">Rp 0</strong></div>
+      <div class="cart__row cart__row--sm"><span>Pajak &amp; layanan (10%)</span><strong id="cartTax">Rp 0</strong>
+      </div>
+      <div class="cart__row cart__row--total"><span>Total</span><strong id="cartTotal">Rp 0</strong></div>
+      <button class="btn btn--primary btn--full" id="checkout" disabled>Checkout via WhatsApp</button>
+      <p class="cart__note">Pembayaran di kasir atau transfer. Estimasi siap 8–12 menit.</p>
+    </div>
+  </aside>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
